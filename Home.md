@@ -46,8 +46,7 @@ Welcome to the MireaIndevidualHelper wiki!
 
      ## Поддержка  
 
-     Если вы нашли ошибку, сообщите о ней:  
-     - [Чат поддержки в Telegram](https://t.me/your_support_chat)  
+     Если вы нашли ошибку, сообщите о ней:   
      - [Issues на GitHub](https://github.com/ghhtt12/MireaIndevidualHelper/issues)  
      
 
